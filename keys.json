@@ -6,6 +6,13 @@
       "status": "ativa",
       "expira": 1882921811,
       "bindMode": "auto"
+    },
+    "56fd76364672b2134bdb1ac099aab7ac1f6690efb56259187018d32ddc6c5e4f": {
+      "nome": "dono",
+      "nivel": "owner",
+      "status": "ativa",
+      "expira": 1882923828,
+      "bindMode": "auto"
     }
   }
 }
